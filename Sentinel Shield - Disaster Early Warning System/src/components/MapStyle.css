@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.leaflet-bar a, .leaflet-bar a.leaflet-disabled{
+    @apply bg-gray-800 text-white;
+}
+.leaflet-bar a:hover{
+    @apply bg-gray-900;
+}
+.leaflet-control-layers {
+  @apply bg-gray-800 text-white rounded-md shadow-md;
+}
+
+.leaflet-container .leaflet-control-attribution {
+    @apply bg-gray-800 text-white;
+}
